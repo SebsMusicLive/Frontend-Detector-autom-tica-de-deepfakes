@@ -1,0 +1,113 @@
+/* ===== Reset y fuente base ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+  background-color: #ffffff; /* Fondo blanco */
+}
+
+/* ===== Contenedor principal ===== */
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #ffffff; /* Blanco puro */
+}
+
+/* ===== Tarjeta de login ===== */
+.login-card {
+  background: #ffffff;
+  padding: 3rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  width: 100%;
+  max-width: 380px;
+  transition: all 0.3s ease;
+}
+
+.login-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Título ===== */
+.title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 2rem;
+}
+
+/* ===== Inputs ===== */
+.form-group {
+  width: 100%;
+  margin-bottom: 1.5rem;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  color: #111827;
+  background-color: #fafafa;
+  transition: border-color 0.3s ease, background 0.3s ease, box-shadow 0.3s;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #6366f1;
+  background-color: #fff;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+/* ===== Botón de login ===== */
+.btn-login {
+  width: 100%;
+  padding: 0.9rem;
+  border: none;
+  border-radius: 10px;
+  background-color: #6366f1;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn-login:hover {
+  background-color: #4f46e5;
+  transform: scale(1.02);
+}
+
+.btn-login:active {
+  transform: scale(0.98);
+}
+
+/* ===== Mensaje de error ===== */
+.mensaje {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #dc2626;
+  background-color: #fee2e2;
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #fca5a5;
+}
+
+/* ===== Versión responsive ===== */
+@media (max-width: 480px) {
+  .login-card {
+    padding: 2rem;
+  }
+  .title {
+    font-size: 1.5rem;
+  }
+}

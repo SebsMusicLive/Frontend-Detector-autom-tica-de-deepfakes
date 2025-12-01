@@ -1,0 +1,166 @@
+/* === HISTORY PAGE STYLE === */
+
+.history-page {
+  min-height: 100vh;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "Poppins", sans-serif;
+  transition: all 0.3s ease;
+}
+
+/* Tema claro/oscuro */
+:root {
+  --bg: #f5f6fa;
+  --card-bg: #fff;
+  --text: #333;
+  --accent: #6c63ff;
+  --shadow: rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="dark"] {
+  --bg: #1e1e2f;
+  --card-bg: #2b2b3c;
+  --text: #f5f5f5;
+  --accent: #9b8cff;
+  --shadow: rgba(0, 0, 0, 0.4);
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--card-bg);
+  box-shadow: 0 2px 8px var(--shadow);
+  padding: 0.8rem 2rem;
+}
+
+.navbar-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.profile-container {
+  position: relative;
+}
+
+.profile-pic {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid var(--accent);
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 50px;
+  right: 0;
+  background: var(--card-bg);
+  border-radius: 10px;
+  box-shadow: 0 4px 12px var(--shadow);
+  overflow: hidden;
+  animation: fadeIn 0.2s ease;
+}
+
+.dropdown-menu button {
+  display: block;
+  width: 100%;
+  padding: 0.8rem 1rem;
+  text-align: left;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.dropdown-menu button:hover {
+  background: var(--accent);
+  color: white;
+}
+
+/* Contenido */
+.history-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  gap: 2rem;
+}
+
+/* Tarjetas */
+.summary-card,
+.records-card {
+  background: var(--card-bg);
+  border-radius: 16px;
+  box-shadow: 0 4px 12px var(--shadow);
+  padding: 1.5rem 2rem;
+  width: 90%;
+  max-width: 1200px;
+}
+
+.summary-card h2 {
+  margin-bottom: 1rem;
+  color: var(--accent);
+}
+
+.charts-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 1.5rem;
+}
+
+/* Tabla */
+.records-card table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.records-card th,
+.records-card td {
+  padding: 0.8rem;
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.records-card th {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.records-card tr:hover {
+  background: rgba(108, 99, 255, 0.1);
+}
+
+.fake {
+  color: #ff5c5c;
+  font-weight: 600;
+}
+
+.real {
+  color: #4caf50;
+  font-weight: 600;
+}
+
+/* Botón volver */
+.back-btn {
+  background: var(--accent);
+  color: white;
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 1.2rem;
+  transition: 0.2s ease;
+}
+
+.back-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
